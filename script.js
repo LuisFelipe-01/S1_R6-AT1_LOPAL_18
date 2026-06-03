@@ -64,11 +64,14 @@ for (let i = 0; i < produtosAlimenticios.length; i++) {
 
 }
 mensagem += "Valor final: R$ " + soma.toFixed(2);
+
 let valorFinalMaior = "---- PRODUTO COM MAIOR PREÇO --- \n";
 valorFinalMaior += "Produto: " + maiorValor.nomeProdutos + "\n";
 valorFinalMaior += "Preço: R$ " + maiorValor.precoDosProdutos.toFixed(2) + "\n";
+
 let valorFinalMenor = "--- PRODUTO COM MENOR PREÇO --- \n";
 valorFinalMenor += "Produto: " + menorValor.nomeProdutos + "\n";
 valorFinalMenor += "Preço: R$ " + menorValor.precoDosProdutos.toFixed(2) + "\n";
+
 alert(mensagem);
 alert(`${valorFinalMaior} ${valorFinalMenor}`);
