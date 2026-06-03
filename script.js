@@ -41,6 +41,20 @@ for (let i = 0; i < 5; i++) {
 
 }
 
+let maiorValor = produtosAlimenticios[0];
+let menorValor = produtosAlimenticios[0];
+
+for (let i = 0; i < produtosAlimenticios.length; i++) {
+    if (produtosAlimenticios[i].precoDosProdutos > maiorValor.precoDosProdutos) {
+        maiorValor = produtosAlimenticios[i];
+    }
+    if (produtosAlimenticios[i].precoDosProdutos < menorValor.precoDosProdutos) {
+        menorValor = produtosAlimenticios[i];
+    }
+}
+
+
+
 let mensagem = "--- PRODUTOS ALIMENTÍCIOS ---- \n\n";
 
 for (let i = 0; i < produtosAlimenticios.length; i++) {
@@ -50,4 +64,11 @@ for (let i = 0; i < produtosAlimenticios.length; i++) {
 
 }
 mensagem += "Valor final: R$ " + soma.toFixed(2);
+let valorFinalMaior = "---- PRODUTO COM MAIOR PREÇO --- \n";
+valorFinalMaior += "Produto: " + maiorValor.nomeProdutos + "\n";
+valorFinalMaior += "Preço: R$ " + maiorValor.precoDosProdutos.toFixed(2) + "\n";
+let valorFinalMenor = "--- PRODUTO COM MENOR PREÇO --- \n";
+valorFinalMenor += "Produto: " + menorValor.nomeProdutos + "\n";
+valorFinalMenor += "Preço: R$ " + menorValor.precoDosProdutos.toFixed(2) + "\n";
 alert(mensagem);
+alert(`${valorFinalMaior} ${valorFinalMenor}`);
